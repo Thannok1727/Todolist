@@ -1,0 +1,6 @@
+{
+  "name": "ZenFocus",
+  "description": "An elegant, Apple-inspired productivity app offering a styled habit tracker, intuitive to-do lists, notes, task-based timers, alarms, and a rich statistics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
